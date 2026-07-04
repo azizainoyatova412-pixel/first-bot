@@ -1,0 +1,12 @@
+{
+  "english": [
+    {"id": 1, "name": "🎯 Cambridge Learning Center", "price": "550,000 so'm", "time": "Du-Chor-Ju (16:00)", "result": "IELTS 7.5+", "rating": 4.8},
+    {"id": 2, "name": "🚀 Everest Academy", "price": "500,000 so'm", "time": "Se-Pay-Sha (09:00)", "result": "IELTS 7.0+", "rating": 4.5}
+  ],
+  "math": [
+    {"id": 3, "name": "🧮 Registon O'quv Markazi", "price": "480,000 so'm", "time": "Du-Chor-Ju (14:00)", "result": "92% talaba bo'lgan", "rating": 4.7}
+  ],
+  "it": [
+    {"id": 4, "name": "💻 Astrum IT Academy", "price": "1,200,000 so'm", "time": "Har kuni", "result": "Xalqaro sertifikat", "rating": 4.9}
+  ]
+}
