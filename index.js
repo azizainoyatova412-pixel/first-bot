@@ -89,5 +89,9 @@ bot.action('back_to_home', (ctx) => {
 
 bot.launch().then(() => console.log('🚀 Bot 100% muvaffaqiyatli ishga tushdi!'));
 
+bot.catch((err, ctx) => {
+  console.log('Xato:', err.message);
+});
+
 process.once('SIGINT', () => bot.stop('SIGINT'));
 process.once('SIGTERM', () => bot.stop('SIGTERM'));
